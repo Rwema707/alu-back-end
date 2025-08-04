@@ -10,7 +10,3 @@ Install the `requests` module using:
 pip install requests
 ```
 
-or
-```sh
-python3 -m pip install requests
-```
